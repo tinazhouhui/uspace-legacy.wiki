@@ -1,8 +1,3 @@
-
-- /spaces: POST, GET
-- /spaces/:id GET, DELETE
-
-
 ### Create space
 - method: POST
 - endpoint: `/spaces`
