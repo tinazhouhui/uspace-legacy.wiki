@@ -1,11 +1,13 @@
 ## Users
 [[User]]
+- `/user`: POST
+- `/users/:sub`: GET, DELETE
 
 ## Spaces
+[[Spaces]]
 - `/spaces`: POST, GET
 - `/spaces/:id` GET, DELETE
 - `/spaces/:id/collaborator` : POST, DELETE
-[[Spaces]]
 
 ## Posts
 [[Posts]]
