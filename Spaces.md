@@ -33,7 +33,7 @@ BODY:
 ```
 {
   user_id: string,
-  role: string ("creator" | "viewer")
+  canWrite: boolean
 }
 ```
 
