@@ -1,7 +1,3 @@
-All the user routes:
-- /user: POST
-- /users/:sub: GET, DELETE
-
 ### Create user
 - method: POST
 - endpoint: `/users`
