@@ -1,5 +1,5 @@
 ## Users
-[[User]]
+[[Users]]
 - `/user`: POST
 - `/users/:sub`: GET, DELETE
 
