@@ -6,25 +6,13 @@
 
 ## Posts
 [[Posts]]
+- /posts: POST
+- /posts/:space_id: GET, DELETE
 
 ## Comments
-### Create comment
-- method: POST
-- endpoint: `/comments`
-
-BODY: 
-```
-{
- content: string,
-  user_id: string,
-  post_id: string
-}
-```
-
-### Delete comment by id
-- method: DELETE
-- endpoint: `/comments/:id`
-- should return the deleted post object
+[[Comments]]
+- /comments: POST
+- /comments/:id: DELETE
 
 ## Space collaborators (USerSpaceRole)
 ### Create a space collaborator
