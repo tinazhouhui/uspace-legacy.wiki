@@ -1,3 +1,5 @@
+[[User]]
+
 ## User
 ### Create user
 - method: POST
