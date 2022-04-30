@@ -4,6 +4,14 @@
 
 ```
 
+  req.body: {
+          email: STRING,
+          email_verified: STRING,
+          username: STRING,
+          picture_url: STRING,
+          sub: STRING
+        }
+
 ```
 
 ###  Response
