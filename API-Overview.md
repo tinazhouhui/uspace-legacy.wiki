@@ -1,20 +1,20 @@
 ## Users
 [[Users]]
 - `/user`: POST
-- `/users/:sub`: GET, DELETE
+- `/users/:sub`: DELETE
 
 ## Spaces
 [[Spaces]]
 - `/spaces`: POST, GET
-- `/spaces/:id` GET, DELETE
-- `/spaces/:id/collaborator` : POST, DELETE
+- `/spaces/:space_id` DELETE
+- `/spaces/:space_id/collaborator`: POST, DELETE
 
 ## Posts
 [[Posts]]
 - `/posts`: POST
-- `/posts/:space_id`: GET, DELETE
+- `/posts/:post_id`:  DELETE
 
 ## Comments
 [[Comments]]
 - `/comments`: POST
-- `/comments/:id`: DELETE
+- `/comments/:comment_id`: DELETE
