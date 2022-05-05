@@ -5,16 +5,17 @@
 
 ## Spaces
 [[Spaces]]
-- `/spaces`: POST, GET
-- `/spaces/:space_id` DELETE
-- `/spaces/:space_id/collaborator`: POST, DELETE
+- `/spaces`: POST
+- `/spaces/:owner/:page`: GET
+- `/spaces/:spaceId` DELETE
+- `/spaces/:spaceId/collaborator`: POST, DELETE
 
 ## Posts
 [[Posts]]
 - `/posts`: POST
-- `/posts/:post_id`:  DELETE
+- `/posts/:postId`:  DELETE
 
 ## Comments
 [[Comments]]
 - `/comments`: POST
-- `/comments/:comment_id`: DELETE
+- `/comments/:commentId`: DELETE
