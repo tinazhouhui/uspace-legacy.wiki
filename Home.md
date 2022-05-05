@@ -1,7 +1,7 @@
 ## Agenda
 * [[Project set up]]
-* [[FE refactor]]
-* [[BE refactor]]
+* [[Refactor]]
+* [[Lessons learned]]
 
 ## APIs
 [[API Overview]]
