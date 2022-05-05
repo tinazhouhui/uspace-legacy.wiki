@@ -19,3 +19,5 @@ Goals:
 
 ## Github Wiki
   - documenting important info
+
+next: [[Refactor]]
