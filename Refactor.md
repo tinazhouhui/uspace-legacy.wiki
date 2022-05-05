@@ -13,7 +13,7 @@
 <img src="https://user-images.githubusercontent.com/63497846/166903578-e495e9b6-b358-4db7-8e21-264b53c518c7.png" height=500px/>
 
 ## API
-  - swagger/openapi
+  - swagger/openapi + request validation
   - mock server using prism
 
 ![image](https://user-images.githubusercontent.com/63497846/166912834-bb0fd856-3cea-442e-8dd2-36fbed613700.png)
