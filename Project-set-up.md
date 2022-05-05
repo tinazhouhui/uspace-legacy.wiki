@@ -15,7 +15,7 @@ Goals:
 ## Slack Integration
   - any changes in repo would be reflected in the channel, kept us up to date
 
-![image](https://user-images.githubusercontent.com/63497846/166900594-3e2e1785-5ace-4686-9508-bd233afa8e05.png | height=100px)
+![](https://user-images.githubusercontent.com/63497846/166900594-3e2e1785-5ace-4686-9508-bd233afa8e05.png | height=100px)
 
 ## Github Wiki
   - documenting important info
