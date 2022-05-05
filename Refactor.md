@@ -7,6 +7,7 @@
 <img src="https://user-images.githubusercontent.com/63497846/166911622-e1434f2d-14ec-4ebc-aaf8-702bb8d50ed9.png" height=400px/>
 
 ## Routes
+  - reduced amount of api calls --> DB schema modified
 
 <img src="https://user-images.githubusercontent.com/63497846/166902817-52351ea6-a57f-42ca-8799-911eedc08f2d.png" height=500px/>
 <img src="https://user-images.githubusercontent.com/63497846/166903578-e495e9b6-b358-4db7-8e21-264b53c518c7.png" height=500px/>
@@ -14,7 +15,6 @@
 ## API
   - swagger/openapi
   - mock server using prism
-  - reduced amount of api calls --> DB schema modified
 
 ![image](https://user-images.githubusercontent.com/63497846/166912834-bb0fd856-3cea-442e-8dd2-36fbed613700.png)
 
