@@ -18,3 +18,5 @@
 - Testing
   - integrate openapi with jest and supertest
   - jest and testing library for FE
+
+next: [[Lessons learned]]
