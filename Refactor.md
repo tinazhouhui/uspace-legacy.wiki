@@ -16,6 +16,8 @@
   - mock server using prism
   - reduced amount of api calls --> DB schema modified
 
+![image](https://user-images.githubusercontent.com/63497846/166912834-bb0fd856-3cea-442e-8dd2-36fbed613700.png)
+
 ## Testing
   - integrate openapi with jest and supertest
   - jest and testing library for FE
