@@ -16,7 +16,7 @@
   - swagger/openapi + request validation
   - mock server using prism
 
-![image](https://user-images.githubusercontent.com/63497846/166912834-bb0fd856-3cea-442e-8dd2-36fbed613700.png)
+![image](https://user-images.githubusercontent.com/63497846/166922547-28809f8e-8545-4ff7-ab66-bb422398a5cc.png)
 
 ## Testing
   - integrate openapi with jest and supertest
