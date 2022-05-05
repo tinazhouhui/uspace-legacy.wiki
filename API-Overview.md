@@ -8,7 +8,7 @@
 - `/spaces`: POST
 - `/spaces/:owner/:page`: GET
 - `/spaces/:spaceId` DELETE
-- `/spaces/:spaceId/collaborator`: POST, DELETE
+- `/spaces/:spaceId/collaborator/`: POST, DELETE
 
 ## Posts
 [[Posts]]
