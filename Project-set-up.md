@@ -1,10 +1,3 @@
-# How we planned it
-Goals:
- - focus on BE
- - tackle remote work format
-
-# Project workflow
-
 ## Github Project
   - setting up milestones and issues in repo
   - automated issue tracking and board
